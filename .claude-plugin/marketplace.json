@@ -1,0 +1,11 @@
+{
+  "name": "claude-usage-limits",
+  "owner": { "name": "dahabra" },
+  "plugins": [
+    {
+      "name": "usage-limits",
+      "source": "./",
+      "description": "Shows Current session and Current week plan usage above the prompt, styled like Claude's Usage settings"
+    }
+  ]
+}

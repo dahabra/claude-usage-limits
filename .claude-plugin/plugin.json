@@ -1,0 +1,6 @@
+{
+  "name": "usage-limits",
+  "version": "0.1.0",
+  "description": "Shows Current session and Current week plan usage above the prompt, styled like Claude's Usage settings",
+  "types": "./types/index.d.ts"
+}
